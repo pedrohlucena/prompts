@@ -2,6 +2,7 @@
 - Twitch
 - Youtube (Livestream)
 - TikTok
+- Kick
 
 **Input:**
 - **Livestream title suggestion:** "ZERANDO Shift At Midnight + Gears of War: E-Day (mais tarde ⚠️)"
@@ -13,7 +14,8 @@
     - Youtube Title
     - SEO-optimized Youtube Description (Ready for copy-paste)
     - Youtube Tags (500 chars MAX)
-    - TikTok Title 
+    - TikTok Title
+    - Kick Title
 
     For a livestream
 
