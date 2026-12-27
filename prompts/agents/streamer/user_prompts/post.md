@@ -29,4 +29,4 @@
 
 - Add timestamp to the start of the file name
 
-- Write a .txt file in ${REPOSITORY_ROOT}/outputs
+- Write a .md file in ${REPOSITORY_ROOT}/outputs

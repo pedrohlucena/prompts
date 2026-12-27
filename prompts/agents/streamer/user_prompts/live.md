@@ -4,7 +4,7 @@
 - TikTok
 
 **Input:**
-- **Livestream title suggestion:** "FERIADÃO e OPERAÇÕES PRETAS 2 ⚫ - Call of Duty: Black Ops II"
+- **Livestream title suggestion:** "ZERANDO Shift At Midnight + Gears of War: E-Day (mais tarde ⚠️)"
 
 **Output:**
 - Suggestion of a:
@@ -17,4 +17,6 @@
 
     For a livestream
 
-- Write a .txt file in ${REPOSITORY_ROOT}/outputs 
+- Add timestamp to the start of the file name
+
+- Write a .md file in ${REPOSITORY_ROOT}/outputs 
